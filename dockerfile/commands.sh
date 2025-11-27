@@ -1,8 +1,8 @@
 #!/bin/sh
 
-docker build . -t rgirodon/python_helloworld
+docker build . -t clementulrich/python_helloworld
 
-docker run rgirodon/python_helloworld
+docker run clementulrich/python_helloworld
 
-docker push rgirodon/python_helloworld
+docker push clementulrich/python_helloworld
 
