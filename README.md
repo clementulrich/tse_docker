@@ -12,9 +12,9 @@ Lance un conteneur busybox et ouvre un shell (sh) en mode intéractif (it)
 Idem mais sur un environnement plus léger alpine
 - `docker run -it alpine sh`
 
--> Stopper un container : `docker container stop ...`
--> Supprimer un conteuneur avec : `docker container rm ...`
--> Supprimer une image avec : `docker image rm ...`
+> Stopper un container : `docker container stop ...`
+> Supprimer un conteuneur avec : `docker container rm ...`
+> Supprimer une image avec : `docker image rm ...`
 
 
 ## Storage
@@ -32,7 +32,7 @@ Lancer un conteneur spécial :
 - `-d` exécute le conteneur en arrière-plan (mode détaché)
 - `mongodb/mongodb-community-server` image Docker utilisée
 
--> Supprimer un volume avec : `docker volume rm ...`
+> Supprimer un volume avec : `docker volume rm ...`
 
 
 ## Networking
@@ -47,7 +47,7 @@ Créer un Bridge Network, càd un lien entre plusieurs containers avec le même 
 Lancer un shell sur un container alpine basé sur ce network
 - `docker run -it --network my_bridge alpine sh`
 
--> Possibilité de faire les commandes `ip addr` pour voir les ip disponibles et `ping ...` pour tester la connexion
+> Possibilité de faire les commandes `ip addr` pour voir les ip disponibles et `ping ...` pour tester la connexion
 
 
 ## Dockerfile
@@ -64,7 +64,7 @@ Run l'image liée au dockerfile
 Rend l'image accessible (pas seulement locale)
 - `docker push clementulrich/python_helloworld`
 
--> Il est nécessaire de refaire les deux premières étapes en cas de modification du code (ici hello.py)
+> Il est nécessaire de refaire les deux premières étapes en cas de modification du code (ici hello.py)
 
 
 ## Conteneurs et orchestration
