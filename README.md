@@ -67,4 +67,8 @@ Rend l'image accessible (pas seulement locale)
 -> Il est nécessaire de refaire les deux premières étapes en cas de modification du code (ici hello.py)
 
 
-## 
+## Conteneurs et orchestration
+
+Active/désactive le docker compose présent dans le repository
+- `docker-compose up`
+- `docker-compose down`
